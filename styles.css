@@ -1,3 +1,10 @@
+:root {
+    --color-background: #F4F5F4;
+    --color-surface: #FFFFFF;
+    --color-accent: #52796F;
+    --color-text: #2F3E46;
+}
+
 * {
     font-family: 'Inter', sans-serif;
 }
