@@ -13,10 +13,6 @@
     transform: translateY(0);
 }
 
-.gradient-bg {
-    background: linear-gradient(135deg, #ec4899 0%, #ef4444 100%);
-}
-
 .card-hover {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -24,10 +20,6 @@
 .card-hover:hover {
     transform: translateY(-5px);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-}
-
-.dark .card-hover:hover {
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
 html {
@@ -41,8 +33,4 @@ html {
 
 .mobile-menu.open {
     transform: translateX(0);
-}
-
-#home {
-    height: calc(100vh - 1rem);
 }
